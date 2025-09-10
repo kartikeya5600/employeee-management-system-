@@ -1,0 +1,189 @@
+/* General Page Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #2b963c, #12763f); /* fresh blue gradient */
+  margin: 0;
+  padding: 20px;
+  color: #4d6400;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #6a0a0a; /* white heading for dark bg */
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Navigation List */
+.nav-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 14px 20px;
+  margin: 20px auto;
+  max-width: 700px;
+  background: #ffffff; /* white navbar */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  list-style: none;
+}
+
+/* Navigation links */
+.nav-list li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2a5298; /* blue links */
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-list li a:hover {
+  color: #1e3c72;
+  transform: translateY(-2px);
+}
+
+/* Buttons (general) */
+button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 14px;
+  font-weight: 500;
+  transition: all 0.25s ease-in-out;
+}
+
+/* Delete Button */
+button:first-of-type {
+  background: #e74c3c;
+  color: #fff;
+}
+
+button:first-of-type:hover {
+  background: #c0392b;
+  box-shadow: 0 2px 6px rgba(231, 76, 60, 0.4);
+}
+
+/* Edit Button */
+button:last-of-type {
+  background: #3498db;
+  color: #fff;
+}
+
+button:last-of-type:hover {
+  background: #2980b9;
+  box-shadow: 0 2px 6px rgba(52, 152, 219, 0.4);
+}
+
+/* -------------------
+   User Edit Page Form
+------------------- */
+.user-edit-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.user-edit-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 320px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.user-edit-box input {
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.user-edit-box input:focus {
+  border: 1px solid #2a5298;
+}
+
+.user-edit-box button {
+  background: #27ae60;
+  color: #fff;
+  font-weight: bold;
+}
+
+.user-edit-box button:hover {
+  background: #1e8449;
+  box-shadow: 0 2px 6px rgba(39, 174, 96, 0.4);
+}
+
+/* Error Message Styling */
+.error-message {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+/* Employee Table Styling */
+.employee-table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Table Head */
+.employee-table thead {
+  background-color: #9da3af; /* blue header */
+  font-weight: bold;
+  color: #ff0000;
+}
+
+/* Table Cells */
+.employee-table th,
+.employee-table td {
+  padding: 12px 15px;
+  text-align: left;
+  font-size: 14px;
+  color: #031120;
+  border-bottom: 1px solid #dfd9d9;
+}
+
+/* Alternating Row Colors */
+.employee-table tbody tr:nth-child(even) {
+  background-color: #f4f6f8;
+}
+
+.employee-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #dbe5fa; /* light blue hover */
+}
+
+/* Employee Table Buttons */
+.employee-table button {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 12px;
+  font-weight: 500;
+  transition: all 0.25s ease-in-out;
+}
